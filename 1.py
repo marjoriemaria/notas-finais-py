@@ -109,7 +109,7 @@ print(" ")
 somatudo = soma1 + soma2 + soma3
 if somatudo >= 90:
     print(f"O(a) aluno(a) {nome_alu} foi APROVADO(A)!!!")
-    print("Arraou muitooo!!")
+    print("Arrasou muitooo!!")
 elif somatudo >= 60 :
     print(f"O(a) aluno(a) {nome_alu} foi APROVADO(A)!!!")
     print("Parabéns pelo mínimo!!")
