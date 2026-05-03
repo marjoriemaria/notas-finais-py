@@ -128,7 +128,3 @@ else:
                 print("Difícil quando a inteligência não colabora...")
         else:
             print("Vai repetir o ano então, nos veremos novamente ano que vem.")        
-
-
-
-
